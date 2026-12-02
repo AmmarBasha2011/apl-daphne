@@ -1,0 +1,20 @@
+{
+  "name": "daphne",
+  "package": "daphne",
+  "version": "1.0.0",
+  "title": "مكتبة daphne — خادم ASGI لجانجو للغة APL",
+  "description": "خادم ASGI لجانجو. كلمات عربية للغة APL تلف حزمة daphne.",
+  "entry": "daphne_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "daphne"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "daphne"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-daphne"
+}
