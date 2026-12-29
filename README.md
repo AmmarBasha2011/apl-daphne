@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة daphne للغة APL
 
 خادم ASGI لجانجو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `daphne`.
